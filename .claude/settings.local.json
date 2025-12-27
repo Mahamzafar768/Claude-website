@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install)",
+      "Bash(dir components /s)",
+      "Bash(npm run dev)"
+    ]
+  }
+}
